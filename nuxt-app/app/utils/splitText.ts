@@ -24,13 +24,12 @@ function clusterize(str: string) {
   return out;
 }
 export function splitText(el: Element): NodeListOf<Element> {
-  const parts = clusterize(el.textContent || ''); let out = '';
-  for(let i = 0; i < parts.length; i++){
-    out += parts[i] === ' '
-      ? '<span class="ch sp">&nbsp;</span>'
-      : '<span class="ch">' + parts[i] + '</span>';
-  }
-  el.innerHTML = out;
+  // Letters are inline-blocks, which a line may break between: keep each word in one box,
+  // and never start a line with a separator.
+  const words = (el.textContent || '').trim().replace(/\s+([·&])/g, '\u00a0$1').split(/[ \n\t]+/).map(w =>
+    clusterize(w).map(c => '<span class="ch">' + c + '</span>').join(''));
+  el.innerHTML = words.length > 1
+    ? words.map(w => '<span class="w">' + w + '</span>').join(' ')
+    : words[0]!;
   return el.querySelectorAll('.ch');
 }
-

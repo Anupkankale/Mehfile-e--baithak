@@ -1,8 +1,6 @@
-import { site } from '~/data/site'
-
 /** Title, description, canonical and social tags for one page. */
 export function usePageSeo(path: string, title: string, description: string) {
-  const url = site.url + (path === '/' ? '' : `${path.replace(/^\//, '')}/`)
+  const url = useRuntimeConfig().public.siteUrl + (path === '/' ? '' : `${path.replace(/^\//, '')}/`)
   useHead({ link: [{ rel: 'canonical', href: url }] })
   useSeoMeta({
     title, description,

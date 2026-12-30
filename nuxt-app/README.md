@@ -12,3 +12,4 @@ npm run generate   # static site in .output/public
 - `app/animations/` and `app/composables/useSiteAnimations.ts`: GSAP hero, scroll reveals and couplet rotator.
 - `app/composables/`: `useTanpura` (drone), `useGuestbook` (pinned notes in localStorage).
 - Hosting under a sub-path (e.g. GitHub Pages): `NUXT_APP_BASE_URL=/Mehfile-e--baithak/ npm run generate`.
+- The public address comes from the host: automatic on Vercel, otherwise set `NUXT_PUBLIC_SITE_URL` (with a trailing slash).

@@ -60,7 +60,7 @@ a{color:inherit}
 .mnote svg{display:block;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
 .mnote .sa{font-family:var(--deva);color:var(--gold-lit)}
 
-.wrap{width:min(1120px,92vw);margin-inline:auto;position:relative;z-index:2}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto;position:relative;z-index:2}
 
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;
@@ -81,10 +81,10 @@ a{color:inherit}
 @media(max-width:860px){
   .burger{display:grid}
   .nav .wrap>.btn{margin-left:auto;padding:.6rem 1.1rem;font-size:.74rem;white-space:nowrap}
-  .nav nav{display:none;position:absolute;top:calc(100% + 14px);left:-4vw;right:-4vw;background:var(--lacquer);border-block:1px solid var(--hair)}
+  .nav nav{display:none;position:absolute;top:calc(100% + 14px);left:-20px;right:-20px;background:var(--lacquer);border-block:1px solid var(--hair)}
   .nav.open{background:var(--lacquer)}
   .nav.open nav{display:block}
-  .nav ul{display:block;padding:10px 4vw 18px}
+  .nav ul{display:block;padding:10px 20px 18px}
   .nav a.lnk{display:block;padding:13px 0;font-size:1.05rem}
   .nav a.lnk::after{display:none}
   .nav.open .burger i:first-child{transform:translateY(4.75px) rotate(45deg)}
@@ -113,7 +113,7 @@ a{color:inherit}
 /* each letter is its own layer, so it has to carry the gold itself */
 .title .ch{display:inline-block;will-change:transform,opacity;background:inherit;-webkit-background-clip:text;background-clip:text;
   padding:.25em .04em;margin:-.25em -.04em}
-.ch.sp{display:inline-block;width:.26em}
+.w{display:inline-block;white-space:nowrap}
 .roman{font-family:var(--serif);font-size:clamp(.7rem,2.2vw,.9rem);letter-spacing:.44em;color:var(--soft);margin:20px 0 0;padding-left:.44em}
 .urdu{font-family:var(--urdu);font-size:clamp(.95rem,3vw,1.3rem);line-height:2.5;color:var(--gold-lit);
   margin:24px auto 0;max-width:30ch;direction:ltr;font-family:var(--deva);line-height:1.8}
@@ -145,6 +145,8 @@ section{padding:clamp(76px,11vw,140px) 0;position:relative;z-index:2}
   font-size:clamp(1.9rem,5.4vw,3.1rem);margin:0;line-height:1.25}
 .sec-head h1 .ch,.sec-head h2 .ch{display:inline-block}
 .sec-head p{max-width:60ch;margin:16px auto 0;color:var(--soft);font-size:1rem}
+.sec-head h1,.sec-head h2,.sec-head p{text-wrap:balance}
+.sec-head .eyebrow-s{font-size:.74rem;color:var(--gold);margin:0 auto 14px}
 .rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 22px;max-width:220px;color:var(--gold)}
 .rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--hair),var(--gold))}
 .rule::after{background:linear-gradient(270deg,transparent,var(--hair),var(--gold))}
@@ -182,7 +184,7 @@ section{padding:clamp(76px,11vw,140px) 0;position:relative;z-index:2}
 .band{background:linear-gradient(180deg,rgba(194,43,47,.2),rgba(126,18,28,.42),rgba(194,43,47,.2));
   border-block:1px solid var(--hair);text-align:center;overflow:hidden}
 .couplet{min-height:220px;display:grid;place-items:center}
-.couplet .line{font-family:var(--deva);font-size:clamp(1.15rem,3.6vw,2rem);line-height:1.85;color:var(--gold-lit);margin:0;max-width:26ch}
+.couplet .line{font-family:var(--deva);font-size:clamp(1.15rem,3.6vw,2rem);line-height:1.85;color:var(--gold-lit);margin:0 auto;max-width:26ch}
 .couplet .by{font-size:.68rem;letter-spacing:.28em;color:var(--soft);margin-top:20px}
 .marquee{display:flex;gap:44px;white-space:nowrap;margin-top:26px;opacity:.5}
 .marquee span{font-family:var(--serif);font-size:.72rem;letter-spacing:.38em;color:var(--gold)}
@@ -317,6 +319,14 @@ a.voice{display:block;text-decoration:none}
 .partners{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:30px 0}
 .partners span{border:1px solid var(--hair);padding:.55rem 1.2rem;border-radius:999px;font-family:var(--serif);font-size:.82rem;letter-spacing:.1em;color:var(--gold-lit)}
 .center{text-align:center}
+
+/* phones: tighter tracking, so labels stay on one or two tidy lines */
+@media(max-width:560px){
+  .eyebrow,.eyebrow-s{letter-spacing:.16em}
+  .couplet .by{letter-spacing:.16em;text-wrap:balance}
+  .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px}
+  .stat span{display:block;font-size:.68rem;letter-spacing:.08em;margin-top:6px}
+}
 
 @media (prefers-reduced-motion: reduce){
   *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}

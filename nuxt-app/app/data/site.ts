@@ -1,7 +1,6 @@
 // All page content lives here so sections stay plain templates.
 
 export const site = {
-  url: 'https://anupkankale.github.io/Mehfile-e--baithak/',
   phone: '+91 9326869492',
   phoneHref: 'tel:+919326869492',
   phone2: '+91 9821730090',

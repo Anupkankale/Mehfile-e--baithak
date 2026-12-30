@@ -1,11 +1,17 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-const site = 'https://anupkankale.github.io/Mehfile-e--baithak/'
+// Public address, with a trailing slash. Vercel provides its own domain at build time;
+// set NUXT_PUBLIC_SITE_URL to override it, e.g. for a custom domain.
+const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
+const site = process.env.NUXT_PUBLIC_SITE_URL
+  || (vercel ? `https://${vercel}/` : 'https://anupkankale.github.io/Mehfile-e--baithak/')
+const pages = ['/', '/about', '/artists', '/events', '/gallery', '/partner', '/contact']
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
   css: [],
-  nitro: { prerender: { routes: ['/', '/about', '/artists', '/events', '/gallery', '/partner', '/contact'] } },
+  runtimeConfig: { public: { siteUrl: site } },
+  nitro: { prerender: { routes: [...pages, '/sitemap.xml', '/robots.txt'] } },
   app: {
     head: {
       htmlAttrs: { lang: 'en' },
@@ -20,7 +26,6 @@ export default defineNuxtConfig({
         { property: 'og:locale', content: 'en_IN' },
         { property: 'og:title', content: "Mehfil-E-Baithak | Live Ghazals, Shayari & Acoustic Melodies in Kalyan" },
         { property: 'og:description', content: "Live ghazals, shayari and acoustic melodies by candlelight in Kalyan, Maharashtra." },
-        { property: 'og:url', content: site },
         { property: 'og:image', content: site + 'og-image.jpg' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
