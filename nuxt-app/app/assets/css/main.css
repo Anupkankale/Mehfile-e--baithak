@@ -102,12 +102,17 @@ a{color:inherit}
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;
   text-align:center;padding:116px 0 0;position:relative;overflow:hidden}
-.mehrab{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:min(620px,94vw);height:auto;z-index:1;opacity:.5}
+/* hidden until hero.ts starts the entrance; shown anyway after 3s if the script is slow or blocked */
+.hero>*{visibility:hidden;animation:hero-show 0s 3s forwards}
+.hero.ready>*{visibility:visible;animation:none}
+@keyframes hero-show{to{visibility:visible}}
+.mehrab{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:min(620px,94vw);z-index:1;opacity:.5}
+.mehrab svg{display:block;width:100%;height:auto}
 .mehrab path,.mehrab circle{stroke:var(--gold);fill:none;stroke-width:1.1;vector-effect:non-scaling-stroke}
 .hero .wrap{z-index:3}
 .eyebrow{font-size:.7rem;letter-spacing:.42em;color:var(--gold);margin:0 0 24px;font-weight:300}
 .title{font-family:var(--deva);font-size:clamp(2.7rem,10vw,6rem);line-height:1.04;margin:0;font-weight:400;
-  background:linear-gradient(105deg,var(--gold-deep) 0%,var(--gold) 26%,var(--gold-lit) 46%,var(--gold) 64%,var(--gold-deep) 100%);
+  background:linear-gradient(90deg,var(--gold-deep) 0%,var(--gold) 26%,var(--gold-lit) 46%,var(--gold) 64%,var(--gold-deep) 100%);
   background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 6px 30px rgba(194,43,47,.45))}
 /* each letter is its own layer, so it has to carry the gold itself */

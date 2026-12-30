@@ -1,6 +1,6 @@
 <template>
 <section class="hero">
-  <svg class="mehrab" id="mehrab" viewBox="0 0 560 640" aria-hidden="true">
+  <div class="mehrab"><svg id="mehrab" viewBox="0 0 560 640" aria-hidden="true">
     <path d="M60 620 V300 C60 160 155 60 280 60 C405 60 500 160 500 300 V620"/>
     <path d="M92 620 V302 C92 178 176 92 280 92 C384 92 468 178 468 302 V620"/>
     <path d="M280 60 L280 22"/>
@@ -9,7 +9,7 @@
     <path d="M196 620 V330 C196 284 233 248 280 248 C327 248 364 284 364 330 V620"/>
     <path d="M60 620 H500"/>
     <path d="M118 372 h-28 M470 372 h-28 M118 452 h-28 M470 452 h-28"/>
-  </svg>
+  </svg></div>
 
   <div class="wrap">
     <p class="eyebrow">क्षण सुरांचे, नाते मनाचे · Kalyan</p>
