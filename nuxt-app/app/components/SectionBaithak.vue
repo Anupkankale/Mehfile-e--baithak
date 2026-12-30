@@ -3,16 +3,13 @@
   <div class="wrap intro">
     <div class="copy">
       <div class="rule" style="margin-left:0;justify-content:flex-start"><b>❖</b></div>
-      <p class="eyebrow-s">THE PHILOSOPHICAL HEART</p>
-      <p class="philo">"हम अजनबी थे, सुरों ने पहचान कराई... क्षण सुरांचे, नाते मनाचे..."</p>
-      <p class="lead">What is Mehfil-E-Baithak?</p>
-      <p>Mehfil-E-Baithak began as simple, organic musical sittings among close friends in a small balcony in Kalyan. Tired of the loud, commercial, and detached clubbing setups, we craved an evening where words had depth and melodies had silence to breathe.</p>
-      <p>What started as intimate sittings has blossomed into a beautiful cultural movement. Today, it stands as a community where strangers become immediate friends, and beautiful acoustic sittings turn into memories that stay forever.</p>
-      <p>We create soulful sittings through live ghazals, shayari, bansuri chords, unplugged guitar plucks, and storytelling. This is not just a show. It is a feeling.</p>
+      <p class="eyebrow-s">SINCE 27 DECEMBER 2025</p>
+      <p class="philo">"हम अजनबी थे, सुरों ने पहचान कराई..."</p>
+      <p class="lead">Some gatherings are heard. Some are felt.</p>
+      <p>{{ about[0] }}</p>
+      <p><NuxtLink class="btn" to="/about">Read our story</NuxtLink></p>
       <div class="stats">
-        <div class="stat"><b data-count="8">0</b><span>MEHFILS HOSTED</span></div>
-        <div class="stat"><b data-count="750">0</b><span>GUESTS WELCOMED</span></div>
-        <div class="stat"><b data-count="7">0</b><span>ARTISTS FEATURED</span></div>
+        <div v-for="n in numbers" :key="n.label" class="stat"><b :data-count="n.value" data-suffix="+">0</b><span>{{ n.label }}</span></div>
       </div>
     </div>
     <div class="art">
@@ -43,3 +40,7 @@
   </div>
 </section>
 </template>
+
+<script setup lang="ts">
+import { about, numbers } from '~/data/site'
+</script>

@@ -7,6 +7,7 @@ npm run generate   # static site in .output/public
 ```
 
 - `app/data/site.ts`: all page content (events, artists, gallery, team, contact details). Edit here, not in components.
+- `app/pages/`: Home, About, Artists, Events, Gallery, Partner, Contact. Each page is a list of sections.
 - `app/components/`: one component per section, plus `SectionHead` and `TimelineThread`.
 - `app/animations/` and `app/composables/useSiteAnimations.ts`: GSAP hero, scroll reveals and couplet rotator.
 - `app/composables/`: `useTanpura` (drone), `useGuestbook` (pinned notes in localStorage).

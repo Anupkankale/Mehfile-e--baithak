@@ -1,10 +1,10 @@
 <template>
   <section id="nishist">
     <div class="wrap">
-      <SectionHead eyebrow="आमंत्रण • COME SIT WITH US • स्नेहबंध" title="Request an Invitation" text="Whether you want to join an evening, perform as an artist, host us at a venue, or just say hello over tea." />
+      <SectionHead main eyebrow="आमंत्रण • COME SIT WITH US • स्नेहबंध" title="Request an Invitation" text="Whether you want to join an evening, perform as an artist, host us at a venue, or just say hello over tea." />
       <div class="nishist">
         <div class="detail">
-          <div><b>PHONE</b><span><a :href="site.phoneHref" style="text-decoration:none">{{ site.phone }}</a></span></div>
+          <div><b>PHONE</b><span><a :href="site.phoneHref" style="text-decoration:none">{{ site.phone }}</a></span><span style="display:block"><a :href="site.phone2Href" style="text-decoration:none">{{ site.phone2 }}</a></span></div>
           <div><b>EMAIL</b><span><a :href="`mailto:${site.email}`" style="text-decoration:none">{{ site.email }}</a></span></div>
           <div><b>LOCATION</b><span>{{ site.location }}</span></div>
         </div>

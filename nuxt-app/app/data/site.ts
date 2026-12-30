@@ -4,20 +4,56 @@ export const site = {
   url: 'https://anupkankale.github.io/Mehfile-e--baithak/',
   phone: '+91 9326869492',
   phoneHref: 'tel:+919326869492',
+  phone2: '+91 9821730090',
+  phone2Href: 'tel:+919821730090',
   whatsapp: '919326869492',
   email: 'mehfilebaithak@gmail.com',
+  instagram: 'https://instagram.com/mehfilebaithak',
   location: 'Kalyan, Maharashtra'
 }
 
 export const navLinks = [
-  { href: '#baithak', label: 'Experience' },
-  { href: '#fankaar', label: 'Voices & Chords' },
-  { href: '#safar', label: 'Story' },
-  { href: '#gallery', label: 'Moments' },
-  { href: '#upcoming', label: 'Upcoming' },
-  { href: '#partner', label: 'Partner' },
-  { href: '#nishist', label: 'Contact' }
+  { to: '/about', label: 'About' },
+  { to: '/artists', label: 'Artists' },
+  { to: '/events', label: 'Events' },
+  { to: '/gallery', label: 'Gallery' },
+  { to: '/partner', label: 'Partner' },
+  { to: '/contact', label: 'Contact' }
 ]
+
+export const about = [
+  'Mehfil-e-Baithak is a Mumbai-based musical collective born from a simple idea: bringing people together through the magic of music, poetry and shared emotions. What started as a group of friends coming together for weekend jam sessions has grown into a platform celebrating music, art and local talent.',
+  'Rooted in the timeless charm of Ghazals, Sufi melodies, Bollywood classics and soulful storytelling, we create experiences that connect generations and turn ordinary evenings into unforgettable memories. From intimate private gatherings to grand auditorium performances, every Mehfil is thoughtfully crafted with music, Shayari, storytelling and moments that stay with you long after the last note.',
+  'We believe music has no age, language or boundaries. It simply brings people closer. Because a Mehfil is never complete without its people.'
+]
+
+export const purpose = [
+  {
+    title: 'Our Mission', role: 'हमारा मक़सद', text: [
+      'Our mission is to curate soulful musical experiences that bring people together through the power of music, Shayari and storytelling. We aim to provide a platform for talented artists, celebrate India\'s rich musical heritage and make timeless melodies accessible to every generation.',
+      'We don\'t just perform music, we create moments, celebrate talent and build a community where everyone feels a part of the Mehfil.'
+    ]
+  },
+  {
+    title: 'Our Vision', role: 'हमारा ख़्वाब', text: [
+      'To build a platform where music becomes a universal language of connection, bringing people, generations and cultures together. We envision Mehfil-e-Baithak as a celebrated musical and cultural experience that gives emerging artists a stage and revives the beauty of timeless melodies.',
+      'Our dream is to take the spirit of a Baithak beyond boundaries, from intimate gatherings to grand stages, creating experiences that people don\'t just attend, but carry in their hearts. Because we believe music has the power to turn strangers into a family.'
+    ]
+  }
+]
+
+export const milestones = [
+  { title: 'GRAND AUDITORIUM PERFORMANCE', text: 'Successfully hosted an auditorium show with 800+ attendees, bringing hundreds of music lovers together under one roof.' },
+  { title: '1500+ HAPPY FACES', text: 'Created memorable live musical experiences with audiences of 1500+ people, united by melodies and emotions.' },
+  { title: 'MUSIC WITH A PURPOSE', text: 'Organised a fundraising initiative to support the development of basic facilities for a school in Palghar.' }
+]
+export const cuttings = [
+  { img: 'press-midday.webp', paper: 'Mid-Day', date: '14 May 2026', title: 'Chai, music, connections', lang: 'en', wide: false },
+  { img: 'press-punyanagari.webp', paper: 'Punya Nagri', date: '', title: 'सुरेल संगीताची ‘मेहफिल-ए-बैठक’', lang: 'mr', wide: false },
+  { img: 'press-jeevandeep.webp', paper: 'Jeevandeep Varta', date: '30 June 2026', title: 'गझल, शायरी-सुरेल संगीताची ‘मेहफिल-ए-बैठक’', lang: 'mr', wide: true }
+]
+// Coverage we have no cutting for yet
+export const press = ['Dainik Bhaskar', 'Bharat News']
 
 const svg = (d: string) => d
 export const elements = [
@@ -38,11 +74,36 @@ export const couplets: [string, string][] = [
 export const marqueeWords = ['ग़ज़ल', 'WAH', 'शायरी', 'SUR', 'बांसुरी', 'TABLA', 'हारमोनियम', 'WAH', 'सूफ़ी', 'SAMA']
 
 export const voices = [
-  { img: 'rahul.webp', name: 'Rahul', role: 'Lead Vocalist' },
-  { img: 'kedar.webp', name: 'Kedar', role: 'Bansuri Artiste' },
-  { img: 'ashutosh.webp', name: 'Ashutosh', role: 'Tabla Master' },
-  { img: 'bhavesh.webp', name: 'Bhavesh', role: 'Grand Pianist' },
-  { img: 'bhushan.webp', name: 'Bhushan', role: 'Acoustic Guitar' }
+  {
+    img: 'rahul.webp', name: 'Rahul Ubale', role: 'Lead Vocalist', roleMr: 'मुख्य गायक',
+    instrument: 'आवाज़ • VOCALS', title: 'The Vessel of Poetry',
+    text: "Soulful classical ghazals and emotional shayari come to life through the gentle modulations of classical vocal training. Rahul translates Ghalib's written sorrow directly into the listener's soul, carrying raw sentiment in every breath and pause.",
+    couplet: 'हज़ारों ख़्वाहिशें ऐसी कि हर ख़्वाहिश पे दम निकले...', poet: 'Mirza Ghalib', philosophy: 'The pause between two emotions.'
+  },
+  {
+    img: 'kedar.webp', name: 'Kedar Ambatkar', role: 'Bansuri Artiste', roleMr: 'बासरी वादक',
+    instrument: 'बांसुरी • BANSURI / FLUTE', title: 'The Breath of Longing',
+    text: 'The bamboo flute breathes organic air into the sitting. Its notes glide through the silent spaces of the candle-lit room, creating an atmospheric, meditative layer that acts as the wind of the evening, clearing all modern hustles.',
+    couplet: 'मन मस्त हुआ तब क्यों बोलै...', poet: 'Kabir', philosophy: 'The breath of the soul.'
+  },
+  {
+    img: 'ashutosh.webp', name: 'Ashutosh Thorat', role: 'Tabla Master', roleMr: 'तबला वादक',
+    instrument: 'तबला • TABLA / RHYTHM', title: 'The Emotional Heartbeat',
+    text: 'Tabla provides the rhythmic dialogue. With every stroke, Ashutosh sets the emotional heartbeat of the baithak, mirroring the rapid anticipation during a classical crescendo or a deep, slow tempo during reflective shayari.',
+    couplet: 'छाप तिलक सब छीनी रे मोसे नैना मिलाइके...', poet: 'Amir Khusrau', philosophy: 'The heartbeat of the baithak.'
+  },
+  {
+    img: 'bhavesh.webp', name: 'Bhavesh Pedgaonkar', role: 'Grand Pianist', roleMr: 'पियानो वादक',
+    instrument: 'साज़-ए-सुर • HARMONIUM & PIANO', title: 'The Harmonic Canvas',
+    text: 'Piano and harmonium map the pitch coordinates. Bhavesh wraps the traditional classical ghazals in rich acoustic backing layers, building structural bridges between historical ragas and modern cinematic chords.',
+    couplet: 'हाथ छूटे भी तो रिश्ते नहीं छूटा करते...', poet: 'Jagjit Singh', philosophy: 'A bridge between silence and sound.'
+  },
+  {
+    img: 'bhushan.webp', name: 'Bhushan More', role: 'Acoustic Guitar', roleMr: 'गिटार वादक',
+    instrument: 'तार • ACOUSTIC GUITAR', title: 'The Rhythmic Companion',
+    text: 'Acoustic guitar holds the acoustic pulse. The gentle plucking of steel and nylon strings by Bhushan brings a modern chamber-music quality, wrapping the traditional classical melodies in warm, organic folk textures.',
+    couplet: 'और भी दुख हैं ज़माने में मोहब्बत के सिवा...', poet: 'Faiz Ahmad Faiz', philosophy: 'Unveiling the hidden frequencies.'
+  }
 ]
 
 export const journey = [
@@ -88,7 +149,7 @@ export const featuredEvent = {
 
 export const numbers = [
   { value: 8, hi: '८+ महफ़िल', label: 'MEHFILS HOSTED' },
-  { value: 750, hi: '७५०+ हमसफ़र', label: 'GUESTS WELCOMED' },
+  { value: 1500, hi: '१५००+ हमसफ़र', label: 'HAPPY FACES' },
   { value: 7, hi: '७+ कलाकार', label: 'ARTISTS FEATURED' }
 ]
 

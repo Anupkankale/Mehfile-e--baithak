@@ -1,7 +1,7 @@
 <template>
   <section id="gallery">
     <div class="wrap">
-      <SectionHead eyebrow="नज़ारा • VISUAL POETRY • चित्रमैफिल" title="Moments That Stayed" />
+      <SectionHead main eyebrow="नज़ारा • VISUAL POETRY • चित्रमैफिल" title="Moments That Stayed" />
       <div class="filters">
         <button v-for="f in galleryFilters" :key="f" :class="{ on: active === f }" @click="setFilter(f)">
           {{ f[0]!.toUpperCase() + f.slice(1) }}

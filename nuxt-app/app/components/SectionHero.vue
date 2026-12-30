@@ -17,8 +17,8 @@
     <p class="roman">GHAZAL · SHAYARI · ACOUSTIC</p>
     <p class="urdu" id="urdu">"हम अजनबी थे, सुरों ने पहचान कराई..."</p>
     <div class="hero-actions">
-      <a class="btn solid" href="#baithak">प्रवेश करा · Enter Mehfil</a>
-      <a class="btn" href="#upcoming">Upcoming sittings</a>
+      <NuxtLink class="btn solid" to="/about">प्रवेश करा · Enter Mehfil</NuxtLink>
+      <NuxtLink class="btn" to="/events">Upcoming sittings</NuxtLink>
     </div>
   </div>
 

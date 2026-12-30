@@ -43,7 +43,6 @@ export function initHero(reduce: boolean) {
     .from('.roman',{opacity:0,letterSpacing:'1.1em',duration:1.2},'-=1.9')
     .from('#urdu',{opacity:0,y:18,duration:1.1},'-=1.1')
     .from('.hero-actions .btn',{opacity:0,y:20,duration:.8,stagger:.12},'-=.8')
-    .to('#nav',{y:0,duration:.8},'-=.6')
     .from('#floor',{opacity:0,scaleX:.82,transformOrigin:'50% 100%',duration:1.1},'-=1.1')
     .from('#harmonium',{opacity:0,y:52,duration:1,ease:'power2.out'},'-=.75')
     .from('#tabla',{opacity:0,y:52,duration:1,ease:'power2.out'},'-=.85')

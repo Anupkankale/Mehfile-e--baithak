@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://anupkankale.github.io/Mehfile-e--baithak/</loc>
-    <lastmod>2026-09-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/about/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/artists/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/events/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/gallery/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/partner/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://anupkankale.github.io/Mehfile-e--baithak/contact/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

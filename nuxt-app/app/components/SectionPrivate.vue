@@ -5,7 +5,7 @@
       <div class="aadaab">
         <div v-for="p in privateCurations" :key="p.title"><h4>{{ p.title }}</h4><p>{{ p.text }}</p></div>
       </div>
-      <p class="center" style="margin-top:34px"><a class="btn" href="#nishist">Inquire For Private Curations</a></p>
+      <p class="center" style="margin-top:34px"><NuxtLink class="btn" to="/contact">Inquire For Private Curations</NuxtLink></p>
     </div>
   </section>
 </template>

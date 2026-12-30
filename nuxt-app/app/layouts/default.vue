@@ -9,3 +9,7 @@
     <MusicToggle />
   </div>
 </template>
+
+<script setup lang="ts">
+useLayoutAnimations()
+</script>
